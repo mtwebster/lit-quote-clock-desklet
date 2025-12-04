@@ -1,0 +1,7 @@
+{
+    "uuid": "lit-quote@mtwebster.org",
+    "name": "Literary Quote Clock",
+    "description": "Displays literary quotes that match the current time from the Literature Clock project",
+    "prevent-decorations": false,
+    "version": "1.0.0"
+}

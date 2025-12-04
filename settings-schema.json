@@ -1,0 +1,21 @@
+{
+    "font-size": {
+        "type": "spinbutton",
+        "default": 14,
+        "min": 8,
+        "max": 72,
+        "step": 1,
+        "units": "pt",
+        "description": "Font size"
+    },
+    "quote-color": {
+        "type": "colorchooser",
+        "default": "white",
+        "description": "Quote text color"
+    },
+    "source-color": {
+        "type": "colorchooser",
+        "default": "#CCCCCC",
+        "description": "Source text color"
+    }
+}

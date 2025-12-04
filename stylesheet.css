@@ -1,0 +1,13 @@
+.litquote-container {
+    padding: 10px;
+    max-width: 600px;
+}
+
+.litquote-quote-label {
+    padding-bottom: 10px;
+}
+
+.litquote-source-label {
+    font-style: italic;
+    padding-top: 5px;
+}
