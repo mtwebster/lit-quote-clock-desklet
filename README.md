@@ -32,11 +32,15 @@ Right-click the desklet and select "Configure" to adjust:
 The desklet downloads quotes from:
 https://github.com/JohannesNE/literature-clock/blob/master/litclock_annotated.csv
 
-The CSV file (~1MB) is downloaded when the desklet starts.
+The CSV file (~1MB) is downloaded on first run and cached locally at:
+`~/.cache/lit-quote@mtwebster.org/litclock_annotated.csv`
+
+The cache is refreshed automatically once per week.
 
 ## How It Works
 
 - The desklet fetches a CSV file containing thousands of literary quotes
+- Data is cached locally and only re-downloaded once per week
 - Each quote is associated with a specific time (e.g., "midnight", "3:15 PM")
 - When the system clock changes, the desklet finds and displays a matching quote
 - If multiple quotes exist for a time, one is randomly selected
